@@ -1,0 +1,5 @@
+name: "realistic_video_prompts"
+title: "写实视频与 Seedance 提示词"
+description: "为抖音和小红书写写实人像、Seedance、面部表情和动物开口说话视频提示词时使用，产出可直接套用的结构、模板和防翻车检查。"
+category: "Work and knowledge"
+include_in_prompt: true
